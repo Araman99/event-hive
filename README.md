@@ -221,3 +221,8 @@ src/
     ├── events/             # route → controller → service → repository
     └── bookings/           # route → controller → service → repository
 ```
+
+# Video link:
+
+[JWT Authentication Flow](https://www.youtube.com/watch?v=HxZSnzNRIgg)
+[Role-Based Authorization](https://www.youtube.com/watch?v=-X_OkY6y-JE)
